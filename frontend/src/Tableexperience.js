@@ -273,7 +273,7 @@ export default function Tableexperience() {
 
                 <tr>
                   <td> {v._id} </td><td>{v.company}</td><td>{v.number}</td><td>{v.title1}</td><td>{v.para}</td>
-                  <td><a href='#' onClick={() => dodel(v._id)}>delete</a></td>
+                <td><button type="button" onClick={() => dodel(v._id)} style={{background:"transparent",border:"none",padding:0,margin:0,color:"#0d6efd",textDecoration:"underline",cursor:"pointer"}}>delete</button></td>
                   <td><a href={"/uexperience/" + v._id}>Edit</a></td>
 
 

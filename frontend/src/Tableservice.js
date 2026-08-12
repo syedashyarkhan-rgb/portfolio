@@ -275,7 +275,7 @@ export default function Tableservice() {
 
                 <tr>
                   <td> {v._id} </td><td>{v.icon1}</td><td>{v.title1}</td><td>{v.para1}</td><td>{v.name1}</td><td>{v.name2}</td><td>{v.name3}</td>
-                  <td><a href='#' onClick={() => dodel(v._id)}>delete</a></td>
+                 <td><button type="button" onClick={() => dodel(v._id)} style={{background:"transparent",border:"none",padding:0,margin:0,color:"#0d6efd",textDecoration:"underline",cursor:"pointer"}}>delete</button></td>
                   <td><a href={"/uservice/" + v._id}>Edit</a></td>
 
 

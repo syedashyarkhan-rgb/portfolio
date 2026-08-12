@@ -274,7 +274,7 @@ export default function Tableheader() {
 
                 <tr>
                   <td> {v._id} </td><td>{v.src}</td><td>{v.title}</td><td>{v.para}</td><td>{v.icon1}</td><td>{v.location}</td><td>{v.icon2}</td><td>{v.email}</td><td>{v.icon3}</td><td>{v.phone}</td><td>{v.icon4}</td><td>{v.link}</td>
-                  <td><a href='#' onClick={() => dodel(v._id)}>delete</a></td>
+                  <td><button type="button" onClick={() => dodel(v._id)} style={{background:"transparent",border:"none",padding:0,margin:0,color:"#0d6efd",textDecoration:"underline",cursor:"pointer"}}>delete</button></td>
                   <td><a href={"/uhero/" + v._id}>Edit</a></td>
 
 

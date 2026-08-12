@@ -1,6 +1,6 @@
 import  Axios  from 'axios';
 import React, { useEffect, useState } from 'react'
-import About from './About';
+
 
 export default function Tableabout() {
     const [tabout,setTabout]=useState([]);
@@ -284,7 +284,7 @@ export default function Tableabout() {
 
                 <tr>
                   <td> {v._id} </td><td>{v.src}</td><td>{v.title}</td><td>{v.para}</td><td>{v.title1}</td><td>{v.phone}</td><td>{v.title2}</td><td>{v.adress}</td><td>{v.title3}</td><td>{v.nationality}</td><td>{v.title4}</td><td>{v.email}</td><td>{v.button}</td>
-                  <td><a href='#' onClick={() => dodel(v._id)}>delete</a></td>
+                  <td><button type="button" onClick={() => dodel(v._id)} style={{background:"transparent",border:"none",padding:0,margin:0,color:"#0d6efd",textDecoration:"underline",cursor:"pointer"}}>delete</button></td>
                   <td><a href={"/uabout/" + v._id}>Edit</a></td>
 
 

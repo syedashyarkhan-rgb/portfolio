@@ -272,7 +272,7 @@ export default function Tableportfolio() {
 
                 <tr>
                   <td> {v._id} </td><td>{v.title}</td><td>{v.name}</td><td>{v.src}</td><td>{v.icon}</td><td>{v.link}</td>
-                  <td><a href='#' onClick={() => dodel(v._id)}>delete</a></td>
+                 <td><button type="button" onClick={() => dodel(v._id)} style={{background:"transparent",border:"none",padding:0,margin:0,color:"#0d6efd",textDecoration:"underline",cursor:"pointer"}}>delete</button></td>
                   <td><a href={"/uportfolio/" + v._id}>Edit</a></td>
 
 

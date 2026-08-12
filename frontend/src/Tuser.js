@@ -273,8 +273,9 @@ export default function Tuser() {
 
                 <tr>
                   <td> {v._id} </td><td>{v.name}</td><td>{v.password}</td><td>{v.email}</td>
-                  <td><a href='#' onClick={() => dodel(v._id)}>delete</a></td>
+                  <td><button type="button" onClick={() => dodel(v._id)} style={{background:"transparent",border:"none",padding:0,margin:0,color:"#0d6efd",textDecoration:"underline",cursor:"pointer"}}>delete</button></td>
                   {/* <td><a href={"/uservice/" + v._id}>Edit</a></td> */}
+                  
 
 
 

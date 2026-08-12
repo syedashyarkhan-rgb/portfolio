@@ -29,7 +29,7 @@ export default function About() {
                                         <div className="row g-5">
                                             <div className="col-xl-5">
                                                 <div className="about-img bg-light p-4 wow fadeInUp" data-wow-delay="0.1s">
-                                                    <img src={"img/" + v.src} className="img-fluid w-100" alt="Image" />
+                                                    <img src={"img/" + v.src} className="img-fluid w-100" alt="About" />
                                                     <div className="sosial-icon">
                                                         <a
                                                             className="btn btn-primary btn-sm-square mb-3"
