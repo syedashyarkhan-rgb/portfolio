@@ -18,7 +18,7 @@ export default function Footer() {
                                         </div>
                                     </div>
                                     <div className="col-12 text-center">
-                                        <span className="text-body"><a href="#" className="border-bottom text-white"><i className="fas fa-copyright text-body me-2"></i>Your Site Name</a>, All right reserved.</span>
+                                        <span className="text-body"><a href="/" className="border-bottom text-white"><i className="fas fa-copyright text-body me-2"></i>Your Site Name</a>, All right reserved.</span>
                                     </div>
                                     <div className="col-12 text-center text-body">
 
