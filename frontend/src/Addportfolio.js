@@ -23,7 +23,7 @@ export default function Addportfolio() {
                    
                    
                     
-                 Axios.post("http://localhost:3000/addportfolio",data,
+                 Axios.post("https://portfolio-backend-five-ochre.vercel.app/addportfolio",data,
                      {
         headers: {
             Authorization: localStorage.getItem("token")

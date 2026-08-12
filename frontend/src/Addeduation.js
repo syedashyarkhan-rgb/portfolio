@@ -20,7 +20,7 @@ export default function Addeduation() {
            
            
             
-         Axios.post("http://localhost:3000/addeducation",data,
+         Axios.post("https://portfolio-backend-five-ochre.vercel.app/addeducation",data,
              {
         headers: {
             Authorization: localStorage.getItem("token")

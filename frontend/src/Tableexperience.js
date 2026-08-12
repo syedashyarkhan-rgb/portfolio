@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Tableexperience() {
     const [experience,setExperience]=useState([])
      useEffect(() => {
-    Axios.get("http://localhost:3000/experience",
+    Axios.get("https://portfolio-backend-five-ochre.vercel.app/experience",
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -18,7 +18,7 @@ export default function Tableexperience() {
   const newlist = experience.filter(v => v._id !== ind);
   setExperience(newlist);
 
-  Axios.delete("http://localhost:3000/delexperience/" + ind,
+  Axios.delete("https://portfolio-backend-five-ochre.vercel.app/delexperience/" + ind,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

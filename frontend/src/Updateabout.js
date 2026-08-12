@@ -21,7 +21,7 @@ export default function Updateabout() {
 
 
   useEffect(()=>{
-      Axios.get("http://localhost:3000/mabout/"+id,
+      Axios.get("https://portfolio-backend-five-ochre.vercel.app/mabout/"+id,
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -64,7 +64,7 @@ const add=(e)=>{
         data.append("button",button);
        
         
-     Axios.post("http://localhost:3000/uabout",data,
+     Axios.post("https://portfolio-backend-five-ochre.vercel.app/uabout",data,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

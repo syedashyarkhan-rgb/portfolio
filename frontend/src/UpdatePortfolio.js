@@ -13,7 +13,7 @@ export default function UpdatePortfolio() {
 
 
     useEffect(() => {
-        Axios.get("http://localhost:3000/mportfolio/" + id,
+        Axios.get("https://portfolio-backend-five-ochre.vercel.app/mportfolio/" + id,
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -43,7 +43,7 @@ export default function UpdatePortfolio() {
         data.append("icon", icon);
 
 
-        Axios.post("http://localhost:3000/uportfolio", data,
+        Axios.post("https://portfolio-backend-five-ochre.vercel.app/uportfolio", data,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

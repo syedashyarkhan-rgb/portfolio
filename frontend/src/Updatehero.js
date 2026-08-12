@@ -20,7 +20,7 @@ export default function Updatehero() {
 
 
   useEffect(()=>{
-      Axios.get("http://localhost:3000/mhero/"+id,
+      Axios.get("https://portfolio-backend-five-ochre.vercel.app/mhero/"+id,
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -69,7 +69,7 @@ const add=(e)=>{
         data.append("link",link);
        
         
-     Axios.post("http://localhost:3000/uhero",data,
+     Axios.post("https://portfolio-backend-five-ochre.vercel.app/uhero",data,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

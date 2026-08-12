@@ -20,7 +20,7 @@ export default function Addexperience() {
                 
                
                 
-             Axios.post("http://localhost:3000/addexperience",data,
+             Axios.post("https://portfolio-backend-five-ochre.vercel.app/addexperience",data,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

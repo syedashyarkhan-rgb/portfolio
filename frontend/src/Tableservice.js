@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Tableservice() {
      const [service,setService]=useState([])
          useEffect(() => {
-        Axios.get("http://localhost:3000/service",
+        Axios.get("https://portfolio-backend-five-ochre.vercel.app/service",
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -17,7 +17,7 @@ export default function Tableservice() {
   const newlist = service.filter(v => v._id !== ind);
   setService(newlist);
 
-  Axios.delete("http://localhost:3000/delservice/" + ind,
+  Axios.delete("https://portfolio-backend-five-ochre.vercel.app/delservice/" + ind,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

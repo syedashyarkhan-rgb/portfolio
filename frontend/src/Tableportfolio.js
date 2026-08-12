@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Tableportfolio() {
     const [portfolio,setPortfolio]=useState([])
          useEffect(() => {
-        Axios.get("http://localhost:3000/portfolio",
+        Axios.get("https://portfolio-backend-five-ochre.vercel.app/portfolio",
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -16,7 +16,7 @@ export default function Tableportfolio() {
   const newlist = portfolio.filter(v => v._id !== ind);
   setPortfolio(newlist);
 
-  Axios.delete("http://localhost:3000/delportfolio/" + ind,
+  Axios.delete("https://portfolio-backend-five-ochre.vercel.app/delportfolio/" + ind,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

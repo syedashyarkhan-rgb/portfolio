@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Header() {
     const [hero, setHero] = useState([])
     useEffect(() => {
-        Axios.get("http://localhost:3000/hero")
+        Axios.get("https://portfolio-backend-five-ochre.vercel.app/hero")
             .then(res => { setHero(res.data.data) })
     }, [])
     return (

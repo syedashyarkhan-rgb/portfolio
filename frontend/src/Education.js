@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Education() {
     const [education,setEducation]=useState([])
     useEffect(() => {
-    Axios.get("http://localhost:3000/education")
+    Axios.get("https://portfolio-backend-five-ochre.vercel.app/education")
       .then(res => { setEducation(res.data.data) })
   }, [])
 

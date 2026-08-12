@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Portfolio() {
   const [portfolio,setPortfolio]=useState([]);
   useEffect(() => {
-    Axios.get("http://localhost:3000/portfolio")
+    Axios.get("https://portfolio-backend-five-ochre.vercel.app/portfolio")
       .then(res => { setPortfolio(res.data.data) })
   }, [])
   return (

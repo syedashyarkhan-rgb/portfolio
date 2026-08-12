@@ -5,7 +5,7 @@ import React, { useEffect, useState } from 'react'
 export default function Tableabout() {
     const [tabout,setTabout]=useState([]);
          useEffect(() => {
-    Axios.get("http://localhost:3000/about",
+    Axios.get("https://portfolio-backend-five-ochre.vercel.app/about",
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -18,7 +18,7 @@ export default function Tableabout() {
   const newlist = tabout.filter(v => v._id !== ind);
   setTabout(newlist);
 
-  Axios.delete("http://localhost:3000/delabout/" + ind,
+  Axios.delete("https://portfolio-backend-five-ochre.vercel.app/delabout/" + ind,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

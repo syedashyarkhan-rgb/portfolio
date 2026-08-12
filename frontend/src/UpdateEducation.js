@@ -13,7 +13,7 @@ export default function UpdateEducation() {
 
 
   useEffect(()=>{
-      Axios.get("http://localhost:3000/meducation/"+id,
+      Axios.get("https://portfolio-backend-five-ochre.vercel.app/meducation/"+id,
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -40,7 +40,7 @@ export default function UpdateEducation() {
         data.append("para",para1);
        
         
-     Axios.post("http://localhost:3000/ueducation",data,
+     Axios.post("https://portfolio-backend-five-ochre.vercel.app/ueducation",data,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

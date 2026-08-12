@@ -34,7 +34,7 @@ export default function Addabout() {
         data.append("button",button);
        
         
-     Axios.post("http://localhost:3000/addabout",data,
+     Axios.post("https://portfolio-backend-five-ochre.vercel.app/addabout",data,
          {
         headers: {
             Authorization: localStorage.getItem("token")

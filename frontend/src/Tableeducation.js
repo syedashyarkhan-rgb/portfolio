@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Tableeducation() {
     const [education,setEducation]=useState([])
       useEffect(() => {
-    Axios.get("http://localhost:3000/education",
+    Axios.get("https://portfolio-backend-five-ochre.vercel.app/education",
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -17,7 +17,7 @@ const dodel = (ind) => {
   const newlist = education.filter(v => v._id !== ind);
   setEducation(newlist);
 
-  Axios.delete("http://localhost:3000/deleducation/" + ind,
+  Axios.delete("https://portfolio-backend-five-ochre.vercel.app/deleducation/" + ind,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

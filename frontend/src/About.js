@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function About() {
     const [about, setAbout] = useState([]);
     useEffect(() => {
-        Axios.get("http://localhost:3000/about")
+        Axios.get("https://portfolio-backend-five-ochre.vercel.app/about")
             .then(res => { setAbout(res.data.data) })
     }, [])
 

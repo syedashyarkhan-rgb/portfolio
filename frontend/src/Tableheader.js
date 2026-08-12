@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Tableheader() {
     const [hero,setHero]=useState([])
         useEffect(() => {
-    Axios.get("http://localhost:3000/hero",
+    Axios.get("https://portfolio-backend-five-ochre.vercel.app/hero",
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -17,7 +17,7 @@ export default function Tableheader() {
   const newlist = hero.filter(v => v._id !== ind);
   setHero(newlist);
 
-  Axios.delete("http://localhost:3000/delhero/" + ind,
+  Axios.delete("https://portfolio-backend-five-ochre.vercel.app/delhero/" + ind,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

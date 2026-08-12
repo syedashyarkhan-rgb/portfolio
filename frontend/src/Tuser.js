@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Tuser() {
      const [account,setAccount]=useState([])
              useEffect(() => {
-            Axios.get("http://localhost:3000/account",
+            Axios.get("https://portfolio-backend-five-ochre.vercel.app/account",
                      {
             headers: {
                 Authorization: localStorage.getItem("token")
@@ -17,7 +17,7 @@ export default function Tuser() {
             const newlist = account.filter(v => v._id !== ind);
             setAccount(newlist);
           
-            Axios.delete("http://localhost:3000/delaccount/" + ind,
+            Axios.delete("https://portfolio-backend-five-ochre.vercel.app/delaccount/" + ind,
                            {
                   headers: {
                       Authorization: localStorage.getItem("token")

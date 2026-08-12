@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Service() {
   const [service,setService]=useState([])
   useEffect(() => {
-      Axios.get("http://localhost:3000/service")
+      Axios.get("https://portfolio-backend-five-ochre.vercel.app/service")
         .then(res => { setService(res.data.data) })
     }, [])
   return (

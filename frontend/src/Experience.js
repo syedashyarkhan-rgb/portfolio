@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 export default function Experience() {
     const [experience, setExperience] = useState([]);
     useEffect(() => {
-        Axios.get("http://localhost:3000/experience")
+        Axios.get("https://portfolio-backend-five-ochre.vercel.app/experience")
             .then(res => { setExperience(res.data.data) })
     }, [])
     return (

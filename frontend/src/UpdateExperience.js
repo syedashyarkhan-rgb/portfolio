@@ -13,7 +13,7 @@ export default function UpdateExperience() {
 
 
     useEffect(() => {
-        Axios.get("http://localhost:3000/mexperience/" + id,
+        Axios.get("https://portfolio-backend-five-ochre.vercel.app/mexperience/" + id,
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -40,7 +40,7 @@ export default function UpdateExperience() {
         data.append("para", para1);
 
 
-        Axios.post("http://localhost:3000/uexperience", data,
+        Axios.post("https://portfolio-backend-five-ochre.vercel.app/uexperience", data,
                  {
         headers: {
             Authorization: localStorage.getItem("token")

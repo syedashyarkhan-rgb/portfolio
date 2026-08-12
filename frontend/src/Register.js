@@ -10,7 +10,7 @@ export default function Register() {
 
 
 	const handleRegister = () => {
-		Axios.post("http://localhost:3000/userregister", {
+		Axios.post("https://portfolio-backend-five-ochre.vercel.app/userregister", {
 			name,
 			password,
 			email

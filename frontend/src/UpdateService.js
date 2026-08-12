@@ -14,7 +14,7 @@ export default function UpdateService() {
 
 
     useEffect(() => {
-        Axios.get("http://localhost:3000/mservice/" + id,
+        Axios.get("https://portfolio-backend-five-ochre.vercel.app/mservice/" + id,
                  {
         headers: {
             Authorization: localStorage.getItem("token")
@@ -45,7 +45,7 @@ export default function UpdateService() {
         data.append("name3", name3);
 
 
-        Axios.post("http://localhost:3000/uservice", data,
+        Axios.post("https://portfolio-backend-five-ochre.vercel.app/uservice", data,
                  {
         headers: {
             Authorization: localStorage.getItem("token")
