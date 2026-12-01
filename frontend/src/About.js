@@ -84,7 +84,7 @@ export default function About() {
                                                     </div>
                                                 </div>
                                                 <a
-                                                    href="/ashyar.pdf"
+                                                    href="/syedhassan.pdf"
                                                     className="btn btn-primary py-2 px-4"
                                                     download
                                                 >

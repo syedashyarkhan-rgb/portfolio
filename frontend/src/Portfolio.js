@@ -1,99 +1,104 @@
-import  Axios  from 'axios';
-import React, { useEffect, useState } from 'react'
+import Axios from "axios";
+import React, { useEffect, useState } from "react";
 
 export default function Portfolio() {
-  const [portfolio,setPortfolio]=useState([]);
-  useEffect(() => {
-    Axios.get("https://portfolio-backend-five-ochre.vercel.app/portfolio")
-      .then(res => { setPortfolio(res.data.data) })
-  }, [])
-  return (
-    <>
-      <div className="container-fluid" id="pigraPortfolio">
-        <div className="container">
-          <div className="row g-0">
 
-            <div className="col-lg-3">
-              <div className="portfolio-header h-100 bg-dark pt-6 pe-6 pb-6">
-                <div className="text-start d-flex flex-column justify-content-center wow fadeInUp">
-                  <p className="text-white sub-title">Portfolio</p>
-                  <h1 className="display-6 text-white mb-0">
-                    My Recent Works
-                  </h1>
-                </div>
-              </div>
-            </div>
+    const [portfolio, setPortfolio] = useState([]);
 
+    useEffect(() => {
+        Axios.get("https://portfolio-backend-five-ochre.vercel.app/portfolio")
+            .then(res => {
+                setPortfolio(res.data.data);
+            })
+            .catch(error => {
+                console.log("Portfolio Error:", error);
+            });
+    }, []);
 
-            <div className="col-lg-9">
-              <div className="portfolio-content h-100 pt-6 ps-6 pb-6">
+    return (
+        <section className="portfolio-section" id="pigraPortfolio">
 
+            <div className="container">
 
-                {/* Project 1 */}
-                {
-                  portfolio.map((v)=>{
-                    return(
-                      <div className="portfolio-item py-5 border-bottom wow fadeInUp">
-                  <div className="row g-4 align-items-center">
+                {/* Section Heading */}
+                <div className="portfolio-heading">
+                    <div>
+                        <span className="portfolio-subtitle">
+                            MY PORTFOLIO
+                        </span>
 
-                    <div className="col-xl-6">
-                      <h4 className="text-body">
-                        {v.title}
-                      </h4>
+                        <h2>My Recent Works</h2>
 
-                      <h1 className="display-6 mb-0">
-                       {v.name}
-                      </h1>
+                        <p>
+                            Explore some of my latest projects and development work.
+                        </p>
                     </div>
+                </div>
 
+                {/* Portfolio Projects */}
+                <div className="row g-4">
 
-                    <div className="col-9 col-xl-4">
-                      <div className="portfolio-img">
-                        <div className="portfolio-img-inner">
+                    {portfolio.map((v, index) => (
 
-                          <img 
-                            src={"img/"+v.src}
-                            className="img-fluid"
-                            alt="Online Course Website"
-                          />
+                        <div className="col-lg-6 col-md-6" key={v._id || index}>
+
+                            <div className="portfolio-card">
+
+                                {/* Project Image */}
+                                <div className="portfolio-image">
+
+                                    <img
+                                        src={"img/" + v.src}
+                                        alt={v.name}
+                                    />
+
+                                    <span className="project-number">
+                                        0{index + 1}
+                                    </span>
+
+                                </div>
+
+                                {/* Project Details */}
+                                <div className="portfolio-details">
+
+                                    <span className="project-category">
+                                        {v.title}
+                                    </span>
+
+                                    <h3>
+                                        {v.name}
+                                    </h3>
+
+                                    <div className="project-footer">
+
+                                        <span className="project-type">
+                                            Full Stack Project
+                                        </span>
+
+                                        <a
+                                            href={v.link}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="project-link"
+                                        >
+                                            View Project
+                                            <i className="fas fa-arrow-right"></i>
+                                        </a>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
 
                         </div>
-                      </div>
-                    </div>
 
+                    ))}
 
-                    <div className="col-3 col-xl-2">
-                      <div className="view-img">
-
-                        <a 
-                          href={v.link}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="btn btn-primary btn-lg-square"
-                        >
-                          <i className={v.icon}></i>
-                        </a>
-
-                      </div>
-                    </div>
-
-                  </div>
                 </div>
 
-                    )
-                  })
-                }
-
-
-
-
-              </div>
             </div>
 
-
-          </div>
-        </div>
-      </div>
-    </>
-  )
+        </section>
+    );
 }

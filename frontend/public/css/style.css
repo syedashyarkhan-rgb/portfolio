@@ -354,41 +354,231 @@
 
 
 /*** Portfolio Start ***/
-.portfolio-content .portfolio-item .portfolio-img {
-    position: relative;
-    width: 100%;
-    height: 150px;
+
+/* =====================================
+   PORTFOLIO SECTION
+===================================== */
+
+.portfolio-section {
+    padding: 100px 0;
+    background: #f7f8fc;
 }
 
-.portfolio-item .portfolio-img .portfolio-img-inner {
-    width: 100%;
-    height: 150px;
-    position: absolute;
-    top: 0;
-    left: 0;
-}
+/* =====================================
+   SECTION HEADING
+===================================== */
 
-.portfolio-item .portfolio-img .portfolio-img-inner img {
-    width: 100%;
-    height: 150px;
-    object-fit: cover;
-}
-
-.portfolio-content .portfolio-item .view-img {
+.portfolio-heading {
     display: flex;
     align-items: center;
-    justify-content: end;
+    justify-content: space-between;
+    margin-bottom: 45px;
 }
 
-.portfolio-content .portfolio-item .portfolio-img .portfolio-img-inner {
-    visibility: hidden;
-    transition: 0.5s;
+.portfolio-subtitle {
+    display: inline-block;
+    color: #6246ea;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
 }
 
-.portfolio-content .portfolio-item:hover .portfolio-img .portfolio-img-inner {
-    visibility: visible;
-    transform: rotate(-6deg);
+.portfolio-heading h2 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #171923;
+    margin-bottom: 12px;
 }
+
+.portfolio-heading p {
+    color: #74788a;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* =====================================
+   PORTFOLIO CARD
+===================================== */
+
+.portfolio-card {
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid #ececf2;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 45px rgba(25, 25, 50, 0.10);
+}
+
+/* =====================================
+   PROJECT IMAGE
+===================================== */
+
+.portfolio-image {
+    position: relative;
+    width: 100%;
+    height: 270px;
+    overflow: hidden;
+    background: #eef0f6;
+}
+
+.portfolio-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+.portfolio-card:hover .portfolio-image img {
+    transform: scale(1.06);
+}
+
+/* Project Number */
+
+.project-number {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    color: #6246ea;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* =====================================
+   PROJECT DETAILS
+===================================== */
+
+.portfolio-details {
+    padding: 27px 25px;
+}
+
+.project-category {
+    display: inline-block;
+    color: #6246ea;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.portfolio-details h3 {
+    color: #171923;
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   PROJECT FOOTER
+===================================== */
+
+.project-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 18px;
+    border-top: 1px solid #eeeeF3;
+}
+
+.project-type {
+    color: #85889a;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #6246ea !important;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+}
+
+.project-link i {
+    transition: transform 0.3s ease;
+}
+
+.project-link:hover {
+    color: #171923 !important;
+}
+
+.project-link:hover i {
+    transform: translateX(5px);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 991px) {
+
+    .portfolio-section {
+        padding: 75px 0;
+    }
+
+    .portfolio-heading h2 {
+        font-size: 34px;
+    }
+
+    .portfolio-image {
+        height: 240px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .portfolio-section {
+        padding: 55px 0;
+    }
+
+    .portfolio-heading h2 {
+        font-size: 29px;
+    }
+
+    .portfolio-heading p {
+        font-size: 14px;
+    }
+
+    .portfolio-image {
+        height: 220px;
+    }
+
+    .portfolio-details {
+        padding: 22px 18px;
+    }
+
+    .portfolio-details h3 {
+        font-size: 20px;
+    }
+
+    .project-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
 /*** Portfolio End ***/
 
 
